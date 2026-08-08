@@ -8,7 +8,7 @@ venv/
 models/
 .hf_cache/
 
-# Data & jobs (large videos, transcripts, etc.)
+# Data & jobs
 data/
 
 # OS
@@ -18,4 +18,3 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
-*.swp
